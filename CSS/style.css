@@ -1,0 +1,26 @@
+/* Parent Class */
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Left side Content */
+.container .left-side{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container .left-side img{
+    width: 100%;
+    height: 100%;
+}
+
+/* Right side Content */
+.right-side h1{
+    border-bottom: 2px solid #ff0000;
+    width: 100%;
+    text-align: center;
+}
